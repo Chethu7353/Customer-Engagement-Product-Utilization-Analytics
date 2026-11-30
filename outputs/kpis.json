@@ -1,0 +1,45 @@
+{
+  "kpis": {
+    "customers": 10000,
+    "overall_churn": 0.1035,
+    "churn_active": 0.06440212055762812,
+    "churn_inactive": 0.14407988587731813,
+    "engagement_retention_ratio": 2.237191642601162,
+    "chi2_activity": 170.99105063077758,
+    "p_value_activity": 4.49484518626288e-39,
+    "share_active": 0.5093,
+    "high_balance_share": 0.25,
+    "high_balance_churn": 0.1176,
+    "other_balance_churn": 0.0988,
+    "hb_inactive_share_of_hb": 0.486,
+    "hb_inactive_churn": 0.16296296296296298,
+    "hb_active_churn": 0.07470817120622568,
+    "hb_inactive_share_of_churners": 0.19130434782608696,
+    "card_churn": 0.10018767143063376,
+    "no_card_churn": 0.11096648226488773,
+    "card_stickiness_pp": 1.0778810834253971,
+    "rsi_mean_retained": 63.74562586251652,
+    "rsi_mean_churned": 49.88684619648884,
+    "at_risk_total": 1215,
+    "at_risk_retained": 1017,
+    "at_risk_retained_balance": 151468497.23000002,
+    "single_product_churn": 0.15008794215360563,
+    "multi_product_churn": 0.054679500307188204
+  },
+  "parameters": {
+    "balance_threshold": 127863.505,
+    "mismatch_threshold": 5.827356404544479,
+    "rsi_weights": {
+      "active": 0.4,
+      "product": 0.3,
+      "tenure": 0.2,
+      "card": 0.1
+    },
+    "product_retention": {
+      "1": 0.8499120578463943,
+      "2": 0.970357454228422,
+      "3": 0.5607843137254902,
+      "4": 0.525
+    }
+  }
+}

@@ -1,0 +1,13 @@
+Check,Result,Detail
+Required columns present,PASS,"All 13 required columns found; 10,000 rows loaded"
+No missing values in analysis fields,PASS,No missing values
+CustomerId is unique,PASS,No duplicate customer IDs
+HasCrCard is strictly binary (0/1),PASS,All values are 0 or 1
+IsActiveMember is strictly binary (0/1),PASS,All values are 0 or 1
+Exited is strictly binary (0/1),PASS,All values are 0 or 1
+NumOfProducts is a positive integer,PASS,Range 1-4
+Balance is non-negative,PASS,No negative balances
+Age within 18-100,PASS,All ages plausible
+Geography limited to France / Spain / Germany,PASS,"France, Germany, Spain"
+Churn label (Exited) has both classes and a plausible rate,PASS,Overall churn rate 10.3%
+Final analysis dataset,PASS,"10,000 customers retained of 10,000 loaded"

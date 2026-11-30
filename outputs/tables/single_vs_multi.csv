@@ -1,0 +1,3 @@
+ProductGroup,Customers,Churned,ChurnRate,RetentionRate
+Multi-product (2+),4883,267,0.054679500307188204,0.9453204996928118
+Single product,5117,768,0.15008794215360563,0.8499120578463943
